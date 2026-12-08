@@ -52,6 +52,7 @@ async function connexion() {
                 localStorage.removeItem("tag")
                 localStorage.removeItem("nom")
                 localStorage.removeItem("id")
+                localStorage.removeItem("chemins")
 
                 return connexion()
             } else { return init() }
